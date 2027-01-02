@@ -1,15 +1,70 @@
-[![My banner](https://raw.githubusercontent.com/BeautifulDirt/BeautifulDirt/main/img/new_banner.png)](https://github.com/BeautifulDirt)
+[![My banner](https://raw.githubusercontent.com/BeautifulDirt/BeautifulDirt/main/img/my_banner.png)](https://github.com/BeautifulDirt)
 
-### 👩 TOP-5 Facts about me:
-1. 💻 **Work experience**: `/experience days of commercial development` in telecommunications and retails;
-2. 🎓 **My Degree**: Master’s degree in `Information Systems and Technologies`;
-3. 🗺 **Language skills**: `Native 🇷🇺`, `Beginner (A2) 🇬🇧`; 
-4. 🎬 **My hobbies**: I love `listening to music`, `reading books` and `leading a fan community`;
-5. 🐱 🐶 I have `five cats` and `a dog named Asya`!
+### 👩 About me:
 
-### :hammer_and_wrench: Languages and Tools: 
-<img src="https://img.shields.io/badge/python-c96379?style=flat&logo=python&logoColor=24232d" title="Python[work]" alt="Python"/> <img src="https://img.shields.io/badge/golang-c96379?style=flat&logo=go&logoColor=24232d" title="Go[study]" alt="Go"/> <img src="https://img.shields.io/badge/fastapi-c96379?style=flat&logo=fastapi&logoColor=24232d" title="FastAPI[work]" alt="FastAPI"/> <img src="https://img.shields.io/badge/flask-c96379?style=flat&logo=flask&logoColor=24232d" title="Flask[work]" alt="Flask"/> <img src="https://img.shields.io/badge/sqlalchemy-c96379?style=flat&logo=sqlalchemy&logoColor=24232d" title="SQLAlchemy[work]" alt="SQLAlchemy"/> <img src="https://img.shields.io/badge/sqlite-c96379?style=flat&logo=sqlite&logoColor=24232d" title="SQLite[work-sql-request]" alt="SQLite"/> <img src="https://img.shields.io/badge/mysql-c96379?style=flat&logo=mysql&logoColor=24232d" title="MySQL[work-sql-request]" alt="MySQL"/> <img src="https://img.shields.io/badge/postgresql-c96379?style=flat&logo=postgresql&logoColor=24232d" title="PostgreSQL[work]" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/oracle-c96379?style=flat&logo=oracle&logoColor=24232d" title="Oracle[work-sql-request]" alt="Oracle"/> <img src="https://img.shields.io/badge/redis-c96379?style=flat&logo=redis&logoColor=24232d" title="Redis[work]" alt="Redis"/> <img src="https://img.shields.io/badge/mongodb-c96379?style=flat&logo=mongodb&logoColor=24232d" title="MongoDB[work]" alt="MongoDB"/> <img src="https://img.shields.io/badge/linux-c96379?style=flat&logo=linux&logoColor=24232d" title="Linux[work]" alt="Linux"/> <img src="https://img.shields.io/badge/git-c96379?style=flat&logo=git&logoColor=24232d" title="Git[work]" alt="Git"/> <img src="https://img.shields.io/badge/docker-c96379?style=flat&logo=docker&logoColor=24232d" title="Docker[work]" alt="Docker"/> <img src="https://img.shields.io/badge/nginx-c96379?style=flat&logo=nginx&logoColor=24232d" title="Nginx[work]" alt="Nginx"/> <img src="https://img.shields.io/badge/CI%2FCD-c96379?style=flat&logo=gitlab&logoColor=24232d" title="CI/CD[work]" alt="CI/CD"/> <img src="https://img.shields.io/badge/GithubAction-c96379?style=flat&logo=github&logoColor=24232d" title="GithubAction[stady]" alt="GithubAction"/> <img src="https://img.shields.io/badge/html-c96379?style=flat&logo=html5&logoColor=24232d" title="HTML[study]" alt="HTML"/> <img src="https://img.shields.io/badge/css-c96379?style=flat&logo=css3&logoColor=24232d" title="CSS[study]" alt="CSS"/> <img src="https://img.shields.io/badge/javascript-c96379?style=flat&logo=javascript&logoColor=24232d" title="JS[study]" alt="JS"/> <img src="https://img.shields.io/badge/VSCode-c96379?style=flat&logo=Visual%20Studio%20Code&logoColor=24232d" title="VSCode[work]" alt="VSCode"/> <img src="https://img.shields.io/badge/Photoshop-c96379?style=flat&logo=Adobe%20Photoshop&logoColor=24232d" title="Photoshop[work]" alt="Ps"/>
+```python
+beautiful_dirt = {
+    "nick": "BeautifulDirt",
+    "role": "Backend Developer",
+    "location": "Russia 🇷🇺",
 
+    "education": {
+        "program": "Information Systems and Technologies",
+        "code": "09.04.02",
+        "university": "Kuban State University",
+        "year": 2021
+    },
+
+    "commercial_experience": {
+        "total_days": /experience,
+        "projects": [
+            "Fintech Systems",
+            "Real Estate Platforms",
+            "Telecom Infrastructure (Cell Towers)"
+        ]
+    },
+
+    "learning": [ "Go", "System Design", "AI Development", "DevOps"],
+
+    "philosophy": [
+        "idempotency > retries",
+        "boring is reliable",
+        "sentry knows before the user does",
+        "geo-data and infrastructure need extra validation"
+    ],
+
+    "tech": {
+        "languages": ["Python"],
+        "backend": ["FastAPI", "Django REST Framework"],
+        "storage": {
+            "relational": ["PostgreSQL", "SQLite", "MySQL"],
+            "document": ["MongoDB"],
+            "in_memory": ["Redis", "Memcached"],
+            "objects": ["S3", "MinIO"]
+        },
+        "messaging": {
+            "broker": ["RabbitMQ", "Apache Kafka"],
+            "task_queue": ["Celery"]
+        },
+        "orchestration": {
+            "workflows": ["Temporal"],
+            "data_pipelines": ["Airflow"]
+        },
+        "infra": ["Docker", "Docker Compose"],
+        "observability": ["Sentry", "Prometheus", "Grafana"]
+    },
+
+    "vibes": {
+        "coffee": True,
+        "coffee_units": "latte with raspberry",
+        "bugs_fixed": "counting…",
+        "bugs_created": "same number, probably",
+        "favorite_comment": "# TODO: fix later",
+        "works_on": ["localhost ✅", "production 🙈"],
+        "deploy_friday": "ask me again on monday"
+    }
+}
+```
 
 ### 👩‍💻🎧 My Playlist of the Day for Coding:
 
@@ -28,8 +83,8 @@
 
 <p align="center">
 <a href="https://github.com/BeautifulDirt">
-  <img alt="Top Languages by Repo" height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=BeautifulDirt&theme=dracula"/>
-  <img alt="Stats" height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BeautifulDirt&theme=dracula"/>
+  <img alt="Top Languages by Repo" height="180em" src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=BeautifulDirt&theme=nord_dark"/>
+  <img alt="Stats" height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BeautifulDirt&theme=nord_dark"/>
 </a>
 </p>
 
@@ -37,7 +92,7 @@
 
 <p align="center">
 <a href="https://leetcode.com/BeautifulDirt/">
-  <img alt="LeetCode Stats" height="300em" src="https://leetcard.jacoblin.cool/BeautifulDirt?theme=nord&font=Noto%20Sans%20Saurashtra&ext=activity"/>
+  <img alt="LeetCode Stats" height="200em" src="https://leetcard.jacoblin.cool/BeautifulDirt?theme=nord&font=Noto%20Sans%20Saurashtra"/>
 </a>
 </p>
 
