@@ -68,11 +68,13 @@ beautiful_dirt = {
 
 ### 👩‍💻🎧 My Playlist of the Day for Coding:
 
- - 🎵 [02:57] WOODJU - in the shadows
- - 🎵 [01:53] forworn - effycore
- - 🎵 [03:11] HAIX - Enough
- - 🎵 [02:18] Lllyric? - A Girl Is A Gun
- - 🎵 [02:35] FINIVOID - Empty Mind
+ - 🎵 [01:40] Rozer_rev, SPXCTR, fate - MONTAGEM ECLIPSE
+ - 🎵 [02:33] SLXEPING TOKYO - 4 AM
+ - 🎵 [03:49] Edward Maya feat. Vika Jigulina - This Is My Life
+ - 🎵 [03:48] a-ha - Take on Me
+ - 🎵 [03:49] SOFY - Cashmere
+ - 🎵 [04:04] Ghost - Mary On A Cross
+ - 🎵 [03:04] Summer Of Haze - Your Ghost Will Come to Play
 
  <img alt="Galina Rogozina" src="https://raw.githubusercontent.com/BeautifulDirt/BeautifulDirt/main/img/animation.gif" align="right" width="300"/>
 
@@ -101,5 +103,5 @@ beautiful_dirt = {
 </p>
 
 <p align="right">
- 🕐 <i>Updated at: 02/01/2027, 03:30:53 (UTC +00:00) - by <strong>github-actions</strong></i>
+ 🕐 <i>Updated at: 02/01/2027, 04:23:02 (UTC +00:00) - by <strong>github-actions</strong></i>
 </p>
