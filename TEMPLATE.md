@@ -5,26 +5,26 @@
 ```python
 beautiful_dirt = {
     "nick": "BeautifulDirt",
-    "role": "Backend Developer",
+    "role": "Backend Developer 💻",
     "location": "Russia 🇷🇺",
 
     "education": {
-        "program": "Information Systems and Technologies",
+        "program": "Information Systems and Technologies 🌐",
         "code": "09.04.02",
-        "university": "Kuban State University",
+        "university": "Kuban State University 🎓",
         "year": 2021
     },
 
     "commercial_experience": {
         "total_days": /experience,
         "projects": [
-            "Fintech Systems",
-            "Real Estate Platforms",
-            "Telecom Infrastructure (Cell Towers)"
+            "Fintech Systems 📈",
+            "Real Estate Platforms 🏬",
+            "Telecom Infrastructure (Cell Towers) 📲"
         ]
     },
 
-    "learning": [ "Go", "System Design", "AI Development", "DevOps"],
+    "learning": [ "Go", "System Design 🚧", "AI Development 👾", "DevOps"],
 
     "philosophy": [
         "idempotency > retries",
@@ -34,34 +34,34 @@ beautiful_dirt = {
     ],
 
     "tech": {
-        "languages": ["Python"],
+        "languages": ["Python 🐍"],
         "backend": ["FastAPI", "Django REST Framework"],
         "storage": {
-            "relational": ["PostgreSQL", "SQLite", "MySQL"],
-            "document": ["MongoDB"],
+            "relational": ["PostgreSQL 🐘", "SQLite", "MySQL"],
+            "document": ["MongoDB 🌿"],
             "in_memory": ["Redis", "Memcached"],
             "objects": ["S3", "MinIO"]
         },
         "messaging": {
-            "broker": ["RabbitMQ", "Apache Kafka"],
+            "broker": ["RabbitMQ 🐇", "Apache Kafka"],
             "task_queue": ["Celery"]
         },
         "orchestration": {
             "workflows": ["Temporal"],
             "data_pipelines": ["Airflow"]
         },
-        "infra": ["Docker", "Docker Compose"],
+        "infra": ["Docker 🐳", "Docker Compose"],
         "observability": ["Sentry", "Prometheus", "Grafana"]
     },
 
     "vibes": {
         "coffee": True,
-        "coffee_units": "latte with raspberry",
+        "coffee_units": "latte with raspberry ☕",
         "bugs_fixed": "counting…",
         "bugs_created": "same number, probably",
         "favorite_comment": "# TODO: fix later",
         "works_on": ["localhost ✅", "production 🙈"],
-        "deploy_friday": "ask me again on monday"
+        "deploy_friday": "ask me again on monday 📆"
     }
 }
 ```
@@ -70,7 +70,7 @@ beautiful_dirt = {
 
 /playlist
 
- <img alt="Galina Rogozina" src="https://raw.githubusercontent.com/BeautifulDirt/BeautifulDirt/main/img/animation.gif" align="right" width="300"/>
+ <img alt="Galina Rogozina" src="https://raw.githubusercontent.com/BeautifulDirt/BeautifulDirt/refs/heads/main/img/quote.gif" align="right" width="300"/>
 
 ### 💬 My quote:
 
